@@ -1,0 +1,15 @@
+{
+  "recommendations": ["Vue.volar",
+    "esbenp.prettier-vscode",// keep your code clean and consistent
+    "dbaeumer.vscode-eslint",// catch syntax errors and enforce code style
+    "octref.vetur", // Vue tooling for VS Code  
+    "antfu.iconify",
+    "antfu.unocss",// UnoCSS IntelliSense for VS Code
+    "antfu.iconify-vscode",
+    "formulahendry.auto-rename-tag",//renames the matching tag automatically when you modify the opening or closing tag
+    "formulahendry.auto-close-tag",// automatically add HTML/XML close tag, same as Visual Studio IDE or Sublime Text
+    "wix.vscode-import-cost",// display the size of the imported package in the editor
+    "streetsidesoftware.code-spell-checker",// spell checker for source code
+]
+
+}
